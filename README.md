@@ -1,67 +1,94 @@
-# 💫 Hakkımda
+<div align="center">
 
-Merhaba! Ben Furkan Karapınar. Yazılım dünyasına ortaokul yıllarında Visual Basic ile adım attım ve o günden bu yana kendimi bu alanda sürekli geliştirmeye çalışıyorum. Küçük yaşlardan itibaren bilgisayarlara olan ilgim, beni önce bilgisayar donanımı ve teknik destek konularında geliştirdi; ardından yazılıma yöneltti.
+![](https://capsule-render.vercel.app/api?type=waving&height=170&section=header&text=Furkan%20Karap%C4%B1nar&fontSize=40&fontColor=ffffff&desc=Yaz%C4%B1l%C4%B1m%20Geli%C5%9Ftirici%20%C2%B7%20E-ticaret%20Otomasyonu%20%26%20Masa%C3%BCst%C3%BC%20Sistemler&descSize=16&descAlignY=68&color=0:1e3a8a,50:1d4ed8,100:0ea5e9&animation=fadeIn)
 
-📌 Özellikle C# ve .NET ile masaüstü uygulamaları geliştirerek sağlam bir temel oluşturdum. Python, Java, PHP, Laravel, Flutter, React, Spring Boot gibi teknolojilerle projeler geliştirerek farklı alanlarda kendimi deneme fırsatı buldum ve deneyimledim. Hedefim; front-end ve back-end tarafında güçlü, kullanıcı odaklı, sürdürülebilir çözümler üretebilen bir full-stack geliştirici olmak.
+**Freelance Yazılım Geliştirici** — Kasım 2022'den bu yana 20+ ticari proje teslim etti.
+Kısa vadeli hedef değil, **çalışan çözüm** üretirim.
 
-🔧 Donanım bilgim sayesinde yazılım geliştirme sürecinde sistemsel farkındalığım yüksek. Kasım 2022'den bu yana freelance olarak farklı sektörlere özel yazılımlar geliştiriyor, taleplere uygun hızlı ve kaliteli çözümler sunuyorum.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/furkan-karapinar)
+[![E-posta](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:furkankarapinar_2003@gmail.com)
+[![Bionluk](https://img.shields.io/badge/Freelance-Bionluk-1D4ED8?style=for-the-badge&logo=fiverr&logoColor=white)](https://bionluk.com/theson45)
 
-🎯 Öğrenmeyi ve üretmeyi seviyorum. Özellikle React ile yaptığım projelerle modern web geliştirme konusundaki bilgimi derinleştiriyorum.
-
-📎 Freelance Çalışmalarım:  
-🔗 [https://bionluk.com/theson45](https://bionluk.com/theson45)
-
-## 🌐 Sosyal Medya
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/furkan-karapinar)  
+</div>
 
 ---
 
-## 🚀 Yetenekler & Deneyimler
+## 👨‍💻 Hakkımda
 
-### 🧠 Backend & Masaüstü
-- C# (.NET Framework / WinForms)
-- Visual Basic
-- Python
-- PHP
-- SQL / SQLite / MySQL / PostgreSQL / SQL Server
-
-### 🌐 Frontend
-- React.js (Tailwind CSS, SweetAlert2, Custom Modal, API Entegrasyonları)
-- HTML / CSS / JavaScript
-
-### 🧰 Diğer
-- Git & GitHub
-- RESTful API Tüketimi
-- JSON / LocalStorage / .env
-- Donanım Bilgisi & Bilgisayar Tamiri
+- 🏭 **Uzmanlık alanım:** E-ticaret operasyon otomasyonları — pazaryeri (Trendyol, Shopify) entegrasyonları, barkodlu depo/paketleme sistemleri, stok & fiyat takip botları, web scraping.
+- 🖥️ **Güçlü yönlerim:** C#/.NET ile production seviyesi masaüstü uygulamalar, React/Node.js ile modern web, PHP ile tamamen işlevsel kurumsal siteler.
+- 🔧 **Farkım:** Donanım ve sistem bilgisine sahibim; yazılımı sadece ekranda değil, çalıştığı makinede anlıyorum. Kurulumdan güncellemeye (auto-updater), lisanslamaya kadar ürünün tamamını teslim ederim.
+- 💼 **Freelance:** Bionluk üzerinde müşteri projeleri + doğrudan firma işleri. Kendi kurduğum ve halen aktif kullanılan sistemlerim var (aşağıda 🔒 ile işaretli olanlar).
+- 📍 Manisa, Türkiye · Yeni projelere ve ekip ortamlarına açığım.
 
 ---
 
-## 💻 Tech Stack
+## 🧩 Ne Yapıyorum?
 
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238A5A44.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Flutter](https://img.shields.io/badge/flutter-%2302569B.svg?style=for-the-badge&logo=flutter&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-%232E2A47.svg?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+| | Alan | Teknolojiler |
+|---|---|---|
+| 🖥️ | **Masaüstü & Backend** | C# (.NET Framework / WinForms), SQLite, MySQL, REST API tasarımı |
+| 🌐 | **Web & Frontend** | React, Node.js/Express, PHP, Tailwind CSS, Socket.IO |
+| 🤖 | **Otomasyon & Bot** | Web scraping, pazaryeri API entegrasyonları, Chrome eklentileri, Electron |
+| 📱 | **Mobil & ML** | Flutter (APK yayınlandı), Python (YOLOv8, OpenCV) |
+
+---
+
+## 🚀 Öne Çıkan Projeler
+
+> 🔒 işaretli projeler ticari/NDA kapsamındadır; kaynak kodu gizlidir, **mülakatta canlı demo** gösterilebilir.
+
+| Proje | Açıklama | Teknolojiler |
+|---|---|---|
+| 🔒 **V-Kasa** | Çok istasyonlu depo paketleme sistemi: barkod okuyucu (COM port + klavye hook) ile sipariş doğrulama, kiosk modu, gömülü HTTP API, otomatik güncelleyici | C#, WinForms, SQLite, DevExpress, ASP.NET Core |
+| 🔒 **V-Firsat** | Kampanya yönetim sistemi — migration, retry/circuit-breaker ve merkezi loglama içeren katmanlı altyapı | C#, MySQL, Dapper, FluentMigrator, Polly, Serilog |
+| 🔒 **Link Scraper (E-Fatura/Sipariş)** | Sipariş link takip aracı + gömülü REST API; dış sistemlerden JSON/CSV sipariş listesi alıp işleyen, CORS destekli yerel sunucu | C#, WinForms, HttpListener, JSON |
+| 🔒 **E-ticaret Operasyon Botları** | Stok & fiyat takip botu (Electron + Socket.IO + Chart.js), yorum yönetimi, kargo/desi hesaplama eklentisi (Chrome Extension) | C#, Node.js, JavaScript, Electron |
+| 🔒 **PHP Kurumsal Siteler** | Transfer/oksijen/ekipman firmalarına admin panelli, SEO yapılı, mail entegrasyonlu dinamik web siteleri | PHP, MySQL, Composer, SMTP |
+| 🔒 **A-MedInfo** | Acil tıp bilgilerini hızlı erişime sunan rehber uygulaması (45+ ekran, offline) | C#, WinForms |
+| 📱 **AmedInfo (Flutter)** | Tüm platformlara build alınan, APK olarak dağıtılan bilgi uygulaması | Flutter, Dart |
+
+📌 **Açık kaynak çalışmalarım** → [Repolarım](https://github.com/furkan-karapinar?tab=repositories) ·
+🔗 **Freelance referanslarım** → [Bionluk Profilim](https://bionluk.com/theson45)
+
+---
+
+## 🛠️ Teknoloji Yığını
+
+<div align="center">
+
+![](https://skillicons.dev/icons?i=csharp,dotnet,cs,react,javascript,nodejs,typescript,html,css,tailwind&theme=dark)
+![](https://skillicons.dev/icons?i=php,laravel,python,flutter,dart,java,spring,mysql,sqlite,git&theme=dark)
+
+**Paket & kütüphane deneyimi:** DevExpress · Dapper · FluentMigrator · Polly · Serilog · CsvHelper · Socket.IO · Chart.js · Cheerio · Electron
+
+</div>
 
 ---
 
 ## 📊 GitHub İstatistikleri
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=furkan-karapinar&theme=dark&hide_border=false)  
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=furkan-karapinar&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=furkan-karapinar&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true&show=reviews" />
+<img height="165" src="https://streak-stats.demolab.com?user=furkan-karapinar&theme=github-dark-blue&hide_border=true&count_private=true" />
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=furkan-karapinar&layout=compact&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true)
+
+</div>
 
 ---
 
-[![](https://visitcount.itsvg.in/api?id=furkan-karapinar&icon=0&color=0)](https://visitcount.itsvg.in)
+## 📬 İletişim
+
+<div align="center">
+
+**İş teklifleri, freelance projeler ve iş birlikleri için:**
+
+[![Email](https://img.shields.io/badge/furkankarapinar_2003%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:furkankarapinar_2003@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/in/furkan--karapinar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/furkan-karapinar)
+[![Bionluk](https://img.shields.io/badge/theson45-1D4ED8?style=for-the-badge&logo=fiverr&logoColor=white)](https://bionluk.com/theson45)
+
+</div>
+
+![](https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:0ea5e9,50:1d4ed8,100:1e3a8a)
