@@ -36,12 +36,12 @@ Kısa vadeli hedef değil, **çalışan çözüm** üretirim.
 
 ## 🚀 Öne Çıkan Projeler
 
-> 🔒 işaretli projeler ticari/NDA kapsamındadır; kaynak kodu gizlidir, **mülakatta canlı demo** gösterilebilir.
+> 🔒 işaretli projeler ticari/NDA kapsamındadır; kaynak kodu gizlidir, **mülakatta canlı demo** gösterilebilir. Ekran görüntülü vitrinler için → [Vaka Çalışmaları](#-vaka-çalışmaları--ekran-görüntülü-proje-vitrini)
 
 | Proje | Açıklama | Teknolojiler |
 |---|---|---|
-| 🔒 **V-Kasa** | Çok istasyonlu depo paketleme sistemi: barkod okuyucu (COM port + klavye hook) ile sipariş doğrulama, kiosk modu, gömülü HTTP API, otomatik güncelleyici | C#, WinForms, SQLite, DevExpress, ASP.NET Core |
-| 🔒 **V-Firsat** | Kampanya yönetim sistemi — migration, retry/circuit-breaker ve merkezi loglama içeren katmanlı altyapı | C#, MySQL, Dapper, FluentMigrator, Polly, Serilog |
+| 🔒 [**V-Kasa**](https://github.com/furkan-karapinar/V-Kasa-showcase) | Çok istasyonlu depo paketleme sistemi: barkod okuyucu (COM port + klavye hook) ile sipariş doğrulama, kiosk modu, gömülü HTTP API, otomatik güncelleyici | C#, WinForms, SQLite, DevExpress, ASP.NET Core |
+| 🔒 [**V-Firsat**](https://github.com/furkan-karapinar/V-Firsat-showcase) | Kampanya yönetim sistemi — migration, retry/circuit-breaker ve merkezi loglama içeren katmanlı altyapı | C#, MySQL, Dapper, FluentMigrator, Polly, Serilog |
 | 🔒 **Link Scraper (E-Fatura/Sipariş)** | Sipariş link takip aracı + gömülü REST API; dış sistemlerden JSON/CSV sipariş listesi alıp işleyen, CORS destekli yerel sunucu | C#, WinForms, HttpListener, JSON |
 | 🔒 **E-ticaret Operasyon Botları** | Stok & fiyat takip botu (Electron + Socket.IO + Chart.js), yorum yönetimi, kargo/desi hesaplama eklentisi (Chrome Extension) | C#, Node.js, JavaScript, Electron |
 | 🔒 **PHP Kurumsal Siteler** | Transfer/oksijen/ekipman firmalarına admin panelli, SEO yapılı, mail entegrasyonlu dinamik web siteleri | PHP, MySQL, Composer, SMTP |
@@ -50,6 +50,46 @@ Kısa vadeli hedef değil, **çalışan çözüm** üretirim.
 
 📌 **Açık kaynak çalışmalarım** → [Repolarım](https://github.com/furkan-karapinar?tab=repositories) ·
 🔗 **Freelance referanslarım** → [Bionluk Profilim](https://bionluk.com/theson45)
+
+---
+
+## 🔍 Vaka Çalışmaları — Ekran Görüntülü Proje Vitrini
+
+> Kaynak kodu gizli olan ticari projelerimin **README + ekran görüntüsü + mimari** içeren vitrin repoları. Görseller, izole demo kopyalarında **kurgusal veriyle** çekildi. 🧪 işaretlilerde gizli bilgi içermeyen, testleriyle birlikte **örnek kod** da var.
+
+**🛒 Shopify & e-ticaret operasyonu**
+
+| Proje | Ne yapıyor? |
+|---|---|
+| [**Shopify_System**](https://github.com/furkan-karapinar/Shopify_System-showcase) 🧪 | 7/24 Windows servisi + WinForms + Blazor: kampanya, stok koruma, sipariş gruplama, etiket, Telegram |
+| [**V-Fırsat**](https://github.com/furkan-karapinar/V-Firsat-showcase) | Otomatik flash kampanya motoru |
+| [**Stok Ayarlayıcı**](https://github.com/furkan-karapinar/StokAyarlayici-showcase) 🧪 | Kural tabanlı Shopify stok otomasyonu (GraphQL, idempotent güncelleme) |
+| [**VODENS Stock Bot**](https://github.com/furkan-karapinar/VODENS_STOCK_BOT-showcase) | Set ürün stok senkronizasyonu ve sepet analizi |
+| [**Shopify CSV Downloader**](https://github.com/furkan-karapinar/Shopify-CSV-Downloader-showcase) | Zamanlanmış sipariş aktarımı ve etiketleme |
+| [**VODENS Shopify Helper**](https://github.com/furkan-karapinar/VODENS_Shopify_Helper-showcase) | Akıllı kargo ve depo etiketi üretici |
+
+**📦 Depo, kargo & iade**
+
+| Proje | Ne yapıyor? |
+|---|---|
+| [**V-Kasa**](https://github.com/furkan-karapinar/V-Kasa-showcase) 🧪 | Barkod doğrulamalı, çok istasyonlu depo paketleme sistemi |
+| [**V-Navlungo**](https://github.com/furkan-karapinar/V-Navlungo-showcase) | Otomatik iade lojistiği ve kargo takip botu |
+| [**Shopifylungo**](https://github.com/furkan-karapinar/Shopifylungo-showcase) | Shopify ↔ Navlungo iade otomasyonu (v1) |
+
+**🤖 Trendyol botları & veri**
+
+| Proje | Ne yapıyor? |
+|---|---|
+| [**Teslimat Botu**](https://github.com/furkan-karapinar/Trendyol_Siparis_Sorulari_Botu-showcase) 🧪 | Sipariş sorularına geçmişten öğrenen otomatik cevap (n-gram benzerliği) |
+| [**Trendyol Cevaplama Botu**](https://github.com/furkan-karapinar/Trendyol_Cevaplama_Botu-showcase) | Müşteri soruları ve iade yönetim paneli |
+| [**Trendyol Scraper**](https://github.com/furkan-karapinar/Trendyol_Scraper-showcase) | Ürün ve yorum verisi toplama servisi |
+
+**💰 Diğer**
+
+| Proje | Ne yapıyor? |
+|---|---|
+| [**Ücret Geçmişi**](https://github.com/furkan-karapinar/UcretGecmisi-showcase) | Ücret, avans ve bakiye takibi (WinForms + PHP REST API) |
+| [**Ücret Geçmişi Mobil**](https://github.com/furkan-karapinar/UcretGecmisiFlutter-showcase) | Aynı API'yi kullanan Flutter istemcisi |
 
 ---
 
