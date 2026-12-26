@@ -2,7 +2,7 @@
 
 **Full Stack Developer** · C#/.NET, Node.js, React, PHP · Manisa, Türkiye
 
-2022'den bu yana işletmeler için masaüstü, web ve otomasyon yazılımları geliştiriyorum. Son olarak bir tekstil firmasının stok, sipariş, paketleme ve iade süreçlerinde kullanılan yazılımları geliştirdim.
+2022'den bu yana işletmeler için masaüstü, web ve otomasyon yazılımları geliştiriyorum. Son olarak bir tekstil firmasının sipariş, paketleme, iade ve müşteri sorusu işlerinde kullanılan yazılımları geliştirdim.
 
 - **Eğitim:** Manisa Celal Bayar Üniversitesi, Bilgisayar Programcılığı (2025), 3,82/4,00, bölüm birincisi
 - **Aradığım:** Bir yazılım ekibinde tam zamanlı pozisyon
@@ -10,35 +10,68 @@
 
 [LinkedIn](https://linkedin.com/in/furkan-karapinar) · [furkankarapinar.2003@gmail.com](mailto:furkankarapinar.2003@gmail.com)
 
-## Öne çıkan projeler
+## Projeler
 
-Müşteri projelerinin kaynak kodu kapalı. Vitrin repolarında ekran görüntüleri, mimari ve bazılarında örnek kod var. Görsellerdeki veriler kurgusal.
+Her sayfada kısa bir tanıtım filmi, projenin çözdüğü sorun ve teknik kararlar var. Kaynak kodları kapalı, ekranlardaki veriler kurgusal.
 
-### [Shopify_System](https://github.com/furkan-karapinar/Shopify_System-showcase): e-ticaret operasyon platformu
-
-Kampanya, stok, sipariş, etiket ve satış raporu işlemleri yerel ağdan tek panelle yönetiliyor. İşler bir Windows servisinde kesintisiz çalışıyor, masaüstü ve web arayüzleri aynı REST API'yi kullanıyor. 1.700'den fazla otomatik testi var.
-
-`.NET 9` `Blazor` `WinForms` `EF Core` `MySQL` `Shopify GraphQL`
-
-### [V-Kasa](https://github.com/furkan-karapinar/V-Kasa-showcase): barkod doğrulamalı depo paketleme
-
-Siparişteki her ürün okutulup doğrulanmadan paket kapatılamıyor. Tek bilgisayarda dört istasyona kadar çalışıyor, HID ve seri port barkod okuyucuları destekliyor.
-
-`C#` `WinForms` `DevExpress` `SQLite` `.NET 8 Minimal API`
-
-<img src="https://raw.githubusercontent.com/furkan-karapinar/V-Kasa-showcase/HEAD/assets/hero.gif" alt="Barkod okutuldukça sipariş kalemlerinin yeşile döndüğü V-Kasa ekranı" width="700">
-
-### [Teslimat Botu](https://github.com/furkan-karapinar/Trendyol_Siparis_Sorulari_Botu-showcase): müşteri sorularına otomatik cevap
-
-"Kargom nerede?" sorularını mağazanın geçmiş cevaplarından öğrenerek yanıtlıyor. Emin olmadığı soruları personele bırakıyor. 2.000 geçmiş konuşmada doğru cevabı %93,3 oranında ilk tahminde buldu.
-
-`.NET 9` `Playwright` `SQLite` `TF-IDF + kNN`
-
-### [V-Navlungo](https://github.com/furkan-karapinar/V-Navlungo-showcase): iade otomasyonu
-
-Shopify'daki iade talebini alıyor, kargo kodunu üretiyor ve takip numarasını Shopify'a yazıyor. Aynı iade için ikinci kez kod üretilmesini engelleyen bir kayıt defteri tutuyor.
-
-`C#` `Shopify GraphQL` `Playwright` `SQLite` `SignalR`
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/furkan-karapinar/Shopify_System-showcase"><img src="https://raw.githubusercontent.com/furkan-karapinar/Shopify_System-showcase/HEAD/assets/kapak.png" alt="Shopify Sistemi tanıtım kapağı"></a>
+<br><b><a href="https://github.com/furkan-karapinar/Shopify_System-showcase">Shopify Sistemi</a></b><br>
+Bir tekstil firmasının etiket, fiyat, kampanya, stok ve satış raporu işlerini tek web panelinde topluyor. 1.700'den fazla otomatik testi var.<br>
+<sub>.NET 9 · Blazor · MySQL · Shopify GraphQL</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/furkan-karapinar/V-Kasa-showcase"><img src="https://raw.githubusercontent.com/furkan-karapinar/V-Kasa-showcase/HEAD/assets/kapak.png" alt="V-Kasa tanıtım kapağı"></a>
+<br><b><a href="https://github.com/furkan-karapinar/V-Kasa-showcase">V-Kasa</a></b><br>
+Paketlenen her ürünü barkodla doğrulatıyor, aynı siparişin iki kişiye düşmesini önlüyor.<br>
+<sub>C# · WinForms · SQLite · .NET 8</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/furkan-karapinar/Trendyol_Siparis_Sorulari_Botu-showcase"><img src="https://raw.githubusercontent.com/furkan-karapinar/Trendyol_Siparis_Sorulari_Botu-showcase/HEAD/assets/kapak.png" alt="Teslimat Botu tanıtım kapağı"></a>
+<br><b><a href="https://github.com/furkan-karapinar/Trendyol_Siparis_Sorulari_Botu-showcase">Teslimat Botu</a></b><br>
+"Kargom nerede?" sorularını mağazanın eski cevaplarından öğrenerek yanıtlıyor. Emin olmadığını çalışana bırakıyor.<br>
+<sub>.NET 9 · Playwright · SQLite · TF-IDF, kNN</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/furkan-karapinar/V-Navlungo-showcase"><img src="https://raw.githubusercontent.com/furkan-karapinar/V-Navlungo-showcase/HEAD/assets/kapak.png" alt="V-Navlungo tanıtım kapağı"></a>
+<br><b><a href="https://github.com/furkan-karapinar/V-Navlungo-showcase">V-Navlungo</a></b><br>
+İadelere kargo kodu alıp numarayı Shopify'a yazıyor. Aynı iadeye iki kez ücret ödenme riskini azaltıyor.<br>
+<sub>C# · Shopify GraphQL · Playwright · SQLite</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/furkan-karapinar/Plise-Kesim-Programi-showcase"><img src="https://raw.githubusercontent.com/furkan-karapinar/Plise-Kesim-Programi-showcase/HEAD/assets/kapak.png" alt="Plise Kesim Programı tanıtım kapağı"></a>
+<br><b><a href="https://github.com/furkan-karapinar/Plise-Kesim-Programi-showcase">Plise Kesim Programı</a></b><br>
+Excel'deki kesim hesabını lisansla satılabilecek bir ürüne dönüştürdü. Formüller sunucuda duruyor.<br>
+<sub>Electron · Next.js · PHP · MySQL</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/furkan-karapinar/Etkinlik-Yonetim-Paneli-showcase"><img src="https://raw.githubusercontent.com/furkan-karapinar/Etkinlik-Yonetim-Paneli-showcase/HEAD/assets/kapak.png" alt="Etkinlik Yönetim Paneli tanıtım kapağı"></a>
+<br><b><a href="https://github.com/furkan-karapinar/Etkinlik-Yonetim-Paneli-showcase">Etkinlik Yönetim Paneli</a></b><br>
+Bir organizasyon firmasının rezervasyon, taksit ve kasa takibini Excel'den tek panele taşıyor.<br>
+<sub>Laravel · Filament · Livewire · MySQL</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/furkan-karapinar/Etkinlik-Oyun-Programi-showcase"><img src="https://raw.githubusercontent.com/furkan-karapinar/Etkinlik-Oyun-Programi-showcase/HEAD/assets/kapak.png" alt="Etkinlik Oyun Programı tanıtım kapağı"></a>
+<br><b><a href="https://github.com/furkan-karapinar/Etkinlik-Oyun-Programi-showcase">Etkinlik Oyun Programı</a></b><br>
+Düğün ve mezuniyetlerde büyük ekrana verilen 11 oyun. Firma içeriği kendisi hazırlıyor.<br>
+<sub>Electron · React · SQLite</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/furkan-karapinar/Ilac-Hatirlatici-showcase"><img src="https://raw.githubusercontent.com/furkan-karapinar/Ilac-Hatirlatici-showcase/HEAD/assets/kapak.png" alt="İlaç Hatırlatıcı tanıtım kapağı"></a>
+<br><b><a href="https://github.com/furkan-karapinar/Ilac-Hatirlatici-showcase">İlaç Hatırlatıcı</a></b><br>
+Kendi ihtiyacım için yazdığım Android uygulaması. İlaç saatini hatırlatıyor, kalan adedi izliyor.<br>
+<sub>Flutter · Dart · şifreli SQLite</sub>
+</td>
+</tr>
+</table>
 
 <details>
 <summary>Diğer müşteri projeleri</summary>
