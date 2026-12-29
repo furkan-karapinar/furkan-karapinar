@@ -1,5 +1,7 @@
 # Furkan Karapınar
 
+<a href="#projeler"><img src="selam.webp" align="right" width="25%" alt="Furkan'ın 3B karakteri el sallıyor, sonra yandaki yazıları ve aşağıdaki projeleri gösteriyor"></a>
+
 **Full Stack Developer** · C#/.NET, Node.js, React, PHP · Manisa, Türkiye
 
 2022'den bu yana işletmeler için masaüstü, web ve otomasyon yazılımları geliştiriyorum. Son olarak bir tekstil firmasının sipariş, paketleme, iade ve müşteri sorusu işlerinde kullanılan yazılımları geliştirdim.
