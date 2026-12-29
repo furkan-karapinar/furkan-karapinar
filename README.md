@@ -89,6 +89,7 @@ Kendi ihtiyacım için yazdığım Android uygulaması. İlaç saatini hatırlat
 
 ## Açık kaynak ve deneysel işler
 
+- [Play Account Switcher](https://github.com/furkan-karapinar/Play-Account-Switcher/blob/main/README.tr.md): root'lu Android telefonda uygulama içi satın almaların hangi Google hesabından ödeneceğini seçen uygulama (Java, MIT). Tanıtım filmi sayfasında
 - [Bridge Files](https://github.com/furkan-karapinar/bridge-files): Windows'tan Linux'a geçenler için Dolphin tabanlı dosya yöneticisi (C++, Qt, KDE)
 - [ios-on7xelte](https://github.com/furkan-karapinar/ios-on7xelte): XNU çekirdeğinin Galaxy J7 Prime'a uyarlanması. Mevcut A5 portunun üzerine kuruldu, emeği geçenler repoda yazıyor
 - [OneUI-for-onyx](https://github.com/furkan-karapinar/OneUI-for-onyx): One UI 8'in POCO F7'ye deneysel uyarlaması
